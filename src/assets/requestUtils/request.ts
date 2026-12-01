@@ -19,7 +19,7 @@ const getAvatarImg = (student: number) => {
 
 const getSchoolIcon = (school: string) => {
     // ========================= Flag Birthday Icon Start =========================
-    if (school.includes("-Birthday")) return `/momotalk/birthday.svg`
+    if (school.includes("-Birthday")) return `${import.meta.env.BASE_URL}birthday.svg`
     // ========================= Flag Birthday Icon End =========================
     if (!schoolList.includes(school))
         return proxy1(`/api/Schools/ETC.png`)
